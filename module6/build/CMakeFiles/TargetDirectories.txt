@@ -1,0 +1,9 @@
+/home/gursimsir/Desktop/CMAKE/module6/build/CMakeFiles/calculator.dir
+/home/gursimsir/Desktop/CMAKE/module6/build/CMakeFiles/edit_cache.dir
+/home/gursimsir/Desktop/CMAKE/module6/build/CMakeFiles/rebuild_cache.dir
+/home/gursimsir/Desktop/CMAKE/module6/build/my_math/CMakeFiles/my_math.dir
+/home/gursimsir/Desktop/CMAKE/module6/build/my_math/CMakeFiles/edit_cache.dir
+/home/gursimsir/Desktop/CMAKE/module6/build/my_math/CMakeFiles/rebuild_cache.dir
+/home/gursimsir/Desktop/CMAKE/module6/build/my_print/CMakeFiles/my_print.dir
+/home/gursimsir/Desktop/CMAKE/module6/build/my_print/CMakeFiles/edit_cache.dir
+/home/gursimsir/Desktop/CMAKE/module6/build/my_print/CMakeFiles/rebuild_cache.dir

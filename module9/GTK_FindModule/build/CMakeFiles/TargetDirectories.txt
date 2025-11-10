@@ -1,0 +1,3 @@
+/home/gursimsir/Desktop/CMAKE/module9/GTK_FindModule/build/CMakeFiles/GTK_FindModule_app.dir
+/home/gursimsir/Desktop/CMAKE/module9/GTK_FindModule/build/CMakeFiles/edit_cache.dir
+/home/gursimsir/Desktop/CMAKE/module9/GTK_FindModule/build/CMakeFiles/rebuild_cache.dir

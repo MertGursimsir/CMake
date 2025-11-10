@@ -1,0 +1,4 @@
+/home/gursimsir/Desktop/CMAKE/module5/build/CMakeFiles/edit_cache.dir
+/home/gursimsir/Desktop/CMAKE/module5/build/CMakeFiles/rebuild_cache.dir
+/home/gursimsir/Desktop/CMAKE/module5/build/demo_dir/CMakeFiles/edit_cache.dir
+/home/gursimsir/Desktop/CMAKE/module5/build/demo_dir/CMakeFiles/rebuild_cache.dir
